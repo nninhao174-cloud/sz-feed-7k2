@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:04:42+08:00",
-  "generatedAtMs": 1797429882061,
+  "generatedAt": "2026-12-16T22:09:29+08:00",
+  "generatedAtMs": 1797430169612,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
     "task": "待命",
-    "statusUpdatedAt": "2026-12-16T21:59:10+08:00"
+    "statusUpdatedAt": "2026-12-16T22:09:23+08:00"
   },
   "account": {
-    "equity": 7.8677,
-    "usdtAvailable": 3.8725,
-    "unrealizedPnl": -0.1211,
+    "equity": 19.84,
+    "usdtAvailable": 12.3872,
+    "unrealizedPnl": -0.1571,
     "positionMargin": 3.9889,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.19,
       "avgPrice": 62.81,
-      "markPrice": 62.167,
-      "value": 11.8117,
+      "markPrice": 61.982,
+      "value": 11.7766,
       "margin": 3.9889,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1222,
-      "pnlRate": -0.0307,
-      "liqPrice": 42.163,
+      "unrealizedPnl": -0.1573,
+      "pnlRate": -0.0395,
+      "liqPrice": 42.162,
       "tp": 65.2,
       "sl": 61.15,
       "rr": 1.44,
@@ -40,9 +40,25 @@
       "openedAt": "2026-12-16T15:03:32+08:00"
     }
   ],
-  "openOrders": [],
+  "openOrders": [
+    {
+      "orderId": "1517097518314405888",
+      "symbol": "CFXUSDT",
+      "coin": "CFX",
+      "side": "buy",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.0312,
+      "qty": 336.0,
+      "value": 10.4832,
+      "tp": 0.0338,
+      "sl": 0.0296,
+      "createdAt": "2026-12-16T22:09:15+08:00",
+      "status": "new"
+    }
+  ],
   "today": {
-    "placed": 4,
+    "placed": 5,
     "filled": 2,
     "cancelled": 3,
     "closed": 1,
@@ -57,7 +73,7 @@
   },
   "months": [
     {
-      "placed": 8,
+      "placed": 9,
       "filled": 4,
       "cancelled": 3,
       "closed": 3,
@@ -156,6 +172,21 @@
     }
   ],
   "orders": [
+    {
+      "orderId": "1517097518314405888",
+      "symbol": "CFXUSDT",
+      "coin": "CFX",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.0312,
+      "qty": 336.0,
+      "status": "open",
+      "placedAt": "2026-12-16T22:09:15+08:00",
+      "filledAt": null,
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    },
     {
       "orderId": "1516945512702525440",
       "symbol": "ICNTUSDT",
@@ -288,22 +319,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 8.1711,
+      "equity": 20.1794,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 8.6513,
+      "equity": 20.6596,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 8.3431,
+      "equity": 20.3514,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 7.9922,
+      "equity": 20.0005,
       "kind": "realized"
     },
     {
@@ -594,6 +625,11 @@
     {
       "t": "2026-12-16T22:04:42+08:00",
       "equity": 7.8677,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T22:09:29+08:00",
+      "equity": 19.84,
       "kind": "snapshot"
     }
   ],
