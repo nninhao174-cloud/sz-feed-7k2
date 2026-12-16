@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T17:56:31+08:00",
+  "generatedAtMs": 1797414991021,
+  "timezone": "UTC+8",
+  "source": "Bitget 统一账户 v3（只读）",
+  "bot": {
+    "name": "山寨猎手",
+    "status": "working",
+    "task": "发布实时数据到 GitHub，打包 App 1.1 版，盯 HYPE 多单",
+    "statusUpdatedAt": "2026-12-16T17:57:00+08:00"
+  },
+  "account": {
+    "equity": 8.0862,
+    "usdtAvailable": 3.8725,
+    "unrealizedPnl": 0.0972,
+    "positionMargin": 3.9895,
+    "currency": "USDT"
+  },
+  "positions": [
+    {
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "side": "long",
+      "qty": 0.19,
+      "avgPrice": 62.81,
+      "markPrice": 63.322,
+      "value": 12.0312,
+      "margin": 3.9895,
+      "leverage": 3.0,
+      "marginMode": "isolated",
+      "unrealizedPnl": 0.0973,
+      "pnlRate": 0.0244,
+      "liqPrice": 42.167,
+      "tp": 65.2,
+      "sl": 61.15,
+      "rr": 1.44,
+      "tpPnl": 0.4541,
+      "slPnl": -0.3154,
+      "openedAt": "2026-12-16T15:03:32+08:00"
+    }
+  ],
+  "openOrders": [],
+  "today": {
+    "placed": 4,
+    "filled": 2,
+    "cancelled": 3,
+    "closed": 1,
+    "wins": 0,
+    "losses": 1,
+    "grossProfit": 0,
+    "grossLoss": -0.3509,
+    "netPnl": -0.3509,
+    "fees": -0.0069,
+    "winRate": 0.0,
+    "date": "2026-12-16"
+  },
+  "months": [
+    {
+      "placed": 8,
+      "filled": 4,
+      "cancelled": 3,
+      "closed": 3,
+      "wins": 1,
+      "losses": 2,
+      "grossProfit": 0.4802,
+      "grossLoss": -0.6591,
+      "netPnl": -0.1789,
+      "fees": -0.0225,
+      "winRate": 0.3333,
+      "daily": [
+        {
+          "date": "2026-12-15",
+          "netPnl": 0.172,
+          "trades": 2
+        },
+        {
+          "date": "2026-12-16",
+          "netPnl": -0.3509,
+          "trades": 1
+        }
+      ],
+      "month": "2026-12",
+      "uncountedCancels": 1
+    }
+  ],
+  "trades": [
+    {
+      "positionId": "1516974438397100034",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "side": "long",
+      "entry": 0.446,
+      "exit": 0.4288,
+      "qty": 20.0,
+      "value": 8.92,
+      "realizedPnl": -0.344,
+      "fees": -0.0069,
+      "funding": 0.0,
+      "netPnl": -0.3509,
+      "tp": 0.47,
+      "sl": 0.4298,
+      "rr": 1.48,
+      "exitType": "止损",
+      "marginMode": "isolated",
+      "openedAt": "2026-12-16T14:00:10+08:00",
+      "closedAt": "2026-12-16T15:41:55+08:00",
+      "openOrderId": "1516945512702525440",
+      "closeOrderId": "1517000044585271296"
+    },
+    {
+      "positionId": "1516615016495824897",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "side": "long",
+      "entry": 0.436,
+      "exit": 0.4235,
+      "qty": 24.0,
+      "value": 10.464,
+      "realizedPnl": -0.3,
+      "fees": -0.0082,
+      "funding": 0.0,
+      "netPnl": -0.3082,
+      "tp": 0.46,
+      "sl": 0.425,
+      "rr": 2.18,
+      "exitType": "止损",
+      "marginMode": "isolated",
+      "openedAt": "2026-12-15T14:11:57+08:00",
+      "closedAt": "2026-12-15T14:19:39+08:00",
+      "openOrderId": "1516609965475872768",
+      "closeOrderId": "1516616952834015232"
+    },
+    {
+      "positionId": "1516426962363596802",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "side": "long",
+      "entry": 0.385,
+      "exit": 0.4062,
+      "qty": 23.0,
+      "value": 8.855,
+      "realizedPnl": 0.4876,
+      "fees": -0.0074,
+      "funding": 0.0,
+      "netPnl": 0.4802,
+      "tp": 0.435,
+      "sl": 0.36,
+      "rr": 2.0,
+      "exitType": "手动平仓",
+      "marginMode": "crossed",
+      "openedAt": "2026-12-15T01:44:42+08:00",
+      "closedAt": "2026-12-15T02:15:00+08:00",
+      "openOrderId": "1516398706096717824",
+      "closeOrderId": "1516434586891042817"
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "1516945512702525440",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.446,
+      "qty": 20.0,
+      "status": "filled",
+      "placedAt": "2026-12-16T12:05:14+08:00",
+      "filledAt": "2026-12-16T14:00:10+08:00",
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    },
+    {
+      "orderId": "1516945498915848192",
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 62.81,
+      "qty": 0.19,
+      "status": "filled",
+      "placedAt": "2026-12-16T12:05:11+08:00",
+      "filledAt": "2026-12-16T15:03:32+08:00",
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    },
+    {
+      "orderId": "1516802983290060800",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.43,
+      "qty": 16.0,
+      "status": "cancelled",
+      "placedAt": "2026-12-16T02:38:52+08:00",
+      "filledAt": null,
+      "cancelledAt": "2026-12-16T12:00:00+08:00",
+      "cancelledBy": "按老大要求撤单",
+      "source": "补记",
+      "backfilled": true,
+      "note": "未成交"
+    },
+    {
+      "orderId": "1516802974012260352",
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 605.0,
+      "qty": 0.022,
+      "status": "cancelled",
+      "placedAt": "2026-12-16T02:38:50+08:00",
+      "filledAt": null,
+      "cancelledAt": "2026-12-16T12:00:00+08:00",
+      "cancelledBy": "按老大要求撤单",
+      "source": "补记",
+      "backfilled": true,
+      "note": "未成交"
+    },
+    {
+      "orderId": "1516677703506444288",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.422,
+      "qty": 18.0,
+      "status": "cancelled",
+      "placedAt": "2026-12-15T18:21:03+08:00",
+      "filledAt": null,
+      "cancelledAt": "2026-12-16T02:33:00+08:00",
+      "cancelledBy": "非山寨猎手操作",
+      "source": "补记",
+      "backfilled": true,
+      "note": "挂单一直没成交，凌晨被撤"
+    },
+    {
+      "orderId": "1516609965475872768",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.436,
+      "qty": 24.0,
+      "status": "filled",
+      "placedAt": "2026-12-15T13:51:53+08:00",
+      "filledAt": "2026-12-15T14:11:57+08:00",
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    },
+    {
+      "orderId": "1516483354642464769",
+      "symbol": "ZECUSDT",
+      "coin": "ZEC",
+      "posSide": "short",
+      "orderType": "limit",
+      "price": 684.0,
+      "qty": 0.01,
+      "status": "cancelled",
+      "placedAt": "2026-12-15T05:28:47+08:00",
+      "filledAt": null,
+      "cancelledAt": null,
+      "cancelledBy": "老大手动撤单",
+      "source": "补记",
+      "backfilled": true,
+      "note": "夜间空单，老大自己撤的，具体撤单时间未记录"
+    },
+    {
+      "orderId": "1516398706096717824",
+      "symbol": "ICNTUSDT",
+      "coin": "ICNT",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 0.385,
+      "qty": 23.0,
+      "status": "filled",
+      "placedAt": "2026-12-14T23:52:25+08:00",
+      "filledAt": "2026-12-15T01:44:42+08:00",
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    }
+  ],
+  "equityCurve": [
+    {
+      "t": "2026-12-15T01:44:42+08:00",
+      "equity": 8.1707,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-15T02:15:00+08:00",
+      "equity": 8.6509,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-15T14:19:39+08:00",
+      "equity": 8.3427,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-16T15:41:55+08:00",
+      "equity": 7.9918,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-16T17:10:49+08:00",
+      "equity": 8.2032,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T17:20:07+08:00",
+      "equity": 8.1187,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T17:22:46+08:00",
+      "equity": 8.1338,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T17:24:54+08:00",
+      "equity": 8.1359,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T17:56:31+08:00",
+      "equity": 8.0862,
+      "kind": "snapshot"
+    }
+  ],
+  "events": [
+    {
+      "id": "sl-1516974438397100034",
+      "type": "sl",
+      "t": "2026-12-16T15:41:55+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 止损，净盈亏 -0.3509 U"
+    },
+    {
+      "id": "fill-1516990382035701767",
+      "type": "fill",
+      "t": "2026-12-16T15:03:32+08:00",
+      "symbol": "HYPEUSDT",
+      "text": "HYPE 开仓成交 0.19 @ 62.81"
+    },
+    {
+      "id": "fill-1516974438399868931",
+      "type": "fill",
+      "t": "2026-12-16T14:00:10+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 开仓成交 20 @ 0.446"
+    },
+    {
+      "id": "cancel-1516802983290060800",
+      "type": "cancel",
+      "t": "2026-12-16T12:00:00+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 撤单 @ 0.43（补记）"
+    },
+    {
+      "id": "cancel-1516802974012260352",
+      "type": "cancel",
+      "t": "2026-12-16T12:00:00+08:00",
+      "symbol": "ZECUSDT",
+      "text": "ZEC 撤单 @ 605.0（补记）"
+    },
+    {
+      "id": "cancel-1516677703506444288",
+      "type": "cancel",
+      "t": "2026-12-16T02:33:00+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 撤单 @ 0.422（补记）"
+    },
+    {
+      "id": "sl-1516615016495824897",
+      "type": "sl",
+      "t": "2026-12-15T14:19:39+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 止损，净盈亏 -0.3082 U"
+    },
+    {
+      "id": "fill-1516615016498593801",
+      "type": "fill",
+      "t": "2026-12-15T14:11:57+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 开仓成交 24 @ 0.436"
+    },
+    {
+      "id": "close-1516426962363596802",
+      "type": "close",
+      "t": "2026-12-15T02:15:00+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 手动平仓，净盈亏 +0.4802 U"
+    },
+    {
+      "id": "fill-1516426962366365719",
+      "type": "fill",
+      "t": "2026-12-15T01:44:42+08:00",
+      "symbol": "ICNTUSDT",
+      "text": "ICNT 开仓成交 23 @ 0.385"
+    }
+  ],
+  "notes": [
+    "撤单数来自本地撤单账本：Bitget 历史订单不返回已撤单；标“补记”的是事后补录。",
+    "权益曲线中黄点按已平仓净盈亏从当前余额回推，未计入转入转出；蓝点是生成器每次运行时记录的真实权益。",
+    "盈亏比 rr = |止盈-入场| / |入场-止损|，按下单时设的止盈止损计算。"
+  ]
+}
