@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:55:50+08:00",
-  "generatedAtMs": 1797422150575,
+  "generatedAt": "2026-12-16T20:00:55+08:00",
+  "generatedAtMs": 1797422455578,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
-    "status": "working",
-    "task": "发布实时数据到 GitHub，打包 App 1.1 版，盯 HYPE 多单",
-    "statusUpdatedAt": "2026-12-16T17:57:00+08:00"
+    "status": "idle",
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-16T20:00:54+08:00"
   },
   "account": {
-    "equity": 8.2129,
+    "equity": 8.1779,
     "usdtAvailable": 3.8725,
-    "unrealizedPnl": 0.2237,
-    "positionMargin": 3.9895,
+    "unrealizedPnl": 0.1894,
+    "positionMargin": 3.9889,
     "currency": "USDT"
   },
   "positions": [
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.19,
       "avgPrice": 62.81,
-      "markPrice": 63.989,
-      "value": 12.1579,
-      "margin": 3.9895,
+      "markPrice": 63.808,
+      "value": 12.1235,
+      "margin": 3.9889,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.224,
-      "pnlRate": 0.0562,
-      "liqPrice": 42.17,
+      "unrealizedPnl": 0.1896,
+      "pnlRate": 0.0476,
+      "liqPrice": 42.173,
       "tp": 65.2,
       "sl": 61.15,
       "rr": 1.44,
@@ -288,22 +288,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 8.1709,
+      "equity": 8.1708,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 8.6511,
+      "equity": 8.651,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 8.3429,
+      "equity": 8.3428,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 7.992,
+      "equity": 7.9919,
       "kind": "realized"
     },
     {
@@ -464,6 +464,11 @@
     {
       "t": "2026-12-16T19:55:50+08:00",
       "equity": 8.2129,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T20:00:55+08:00",
+      "equity": 8.1779,
       "kind": "snapshot"
     }
   ],
