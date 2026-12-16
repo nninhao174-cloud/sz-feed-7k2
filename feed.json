@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:51:03+08:00",
-  "generatedAtMs": 1797429063580,
+  "generatedAt": "2026-12-16T21:57:56+08:00",
+  "generatedAtMs": 1797429476251,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
-    "status": "idle",
-    "task": "待命",
-    "statusUpdatedAt": "2026-12-16T20:00:54+08:00"
+    "status": "working",
+    "task": "扫描 Bitget 涨幅榜开单机会",
+    "statusUpdatedAt": "2026-12-16T21:55:32+08:00"
   },
   "account": {
-    "equity": 7.8156,
+    "equity": 7.875,
     "usdtAvailable": 3.8725,
-    "unrealizedPnl": -0.1731,
+    "unrealizedPnl": -0.1139,
     "positionMargin": 3.9889,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.19,
       "avgPrice": 62.81,
-      "markPrice": 61.898,
-      "value": 11.7606,
+      "markPrice": 62.205,
+      "value": 11.8189,
       "margin": 3.9889,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1733,
-      "pnlRate": -0.0435,
-      "liqPrice": 42.162,
+      "unrealizedPnl": -0.1149,
+      "pnlRate": -0.0288,
+      "liqPrice": 42.164,
       "tp": 65.2,
       "sl": 61.15,
       "rr": 1.44,
@@ -288,22 +288,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 8.171,
+      "equity": 8.1712,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 8.6512,
+      "equity": 8.6514,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 8.343,
+      "equity": 8.3432,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 7.9921,
+      "equity": 7.9923,
       "kind": "realized"
     },
     {
@@ -579,6 +579,11 @@
     {
       "t": "2026-12-16T21:51:03+08:00",
       "equity": 7.8156,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-16T21:57:56+08:00",
+      "equity": 7.875,
       "kind": "snapshot"
     }
   ],
