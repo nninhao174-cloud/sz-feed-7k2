@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T07:18:39+08:00",
-  "generatedAtMs": 1797549519328,
+  "generatedAt": "2026-12-18T07:26:21+08:00",
+  "generatedAtMs": 1797549981658,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,29 +11,36 @@
     "statusUpdatedAt": "2026-12-18T00:00:06+08:00"
   },
   "account": {
-    "equity": 19.6758,
+    "equity": 19.6568,
     "usdtAvailable": 12.857,
-    "unrealizedPnl": 0.0,
-    "positionMargin": 0,
+    "unrealizedPnl": -0.0162,
+    "positionMargin": 3.1895,
     "currency": "USDT"
   },
-  "positions": [],
-  "openOrders": [
+  "positions": [
     {
-      "orderId": "1517277548642418688",
       "symbol": "HYPEUSDT",
       "coin": "HYPE",
-      "side": "buy",
-      "posSide": "long",
-      "orderType": "limit",
-      "price": 63.6,
+      "side": "long",
       "qty": 0.15,
-      "value": 9.54,
+      "avgPrice": 63.6,
+      "markPrice": 63.492,
+      "value": 9.5238,
+      "margin": 3.1895,
+      "leverage": 3.0,
+      "marginMode": "isolated",
+      "unrealizedPnl": -0.0162,
+      "pnlRate": -0.0051,
+      "liqPrice": 42.691,
       "tp": 68.5,
       "sl": 60.6,
-      "createdAt": "2026-12-17T10:04:37+08:00",
-      "status": "new"
-    },
+      "rr": 1.63,
+      "tpPnl": 0.735,
+      "slPnl": -0.45,
+      "openedAt": "2026-12-18T07:18:51+08:00"
+    }
+  ],
+  "openOrders": [
     {
       "orderId": "1517097518314405888",
       "symbol": "CFXUSDT",
@@ -52,7 +59,7 @@
   ],
   "today": {
     "placed": 0,
-    "filled": 0,
+    "filled": 1,
     "cancelled": 0,
     "closed": 0,
     "wins": 0,
@@ -67,7 +74,7 @@
   "months": [
     {
       "placed": 10,
-      "filled": 4,
+      "filled": 5,
       "cancelled": 3,
       "closed": 4,
       "wins": 1,
@@ -201,9 +208,9 @@
       "orderType": "limit",
       "price": 63.6,
       "qty": 0.15,
-      "status": "open",
+      "status": "filled",
       "placedAt": "2026-12-17T10:04:37+08:00",
-      "filledAt": null,
+      "filledAt": "2026-12-18T07:18:51+08:00",
       "cancelledAt": null,
       "source": "bitget",
       "backfilled": false
@@ -355,22 +362,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 20.1858,
+      "equity": 20.1849,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 20.666,
+      "equity": 20.6651,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 20.3578,
+      "equity": 20.3569,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 20.0069,
+      "equity": 20.006,
       "kind": "realized"
     },
     {
@@ -795,7 +802,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 19.6758,
+      "equity": 19.6749,
       "kind": "realized"
     },
     {
@@ -2642,9 +2649,21 @@
       "t": "2026-12-18T07:18:39+08:00",
       "equity": 19.6758,
       "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T07:26:21+08:00",
+      "equity": 19.6568,
+      "kind": "snapshot"
     }
   ],
   "events": [
+    {
+      "id": "fill-1517598218709110829",
+      "type": "fill",
+      "t": "2026-12-18T07:18:51+08:00",
+      "symbol": "HYPEUSDT",
+      "text": "HYPE 开仓成交 0.15 @ 63.6"
+    },
     {
       "id": "sl-1516990382037123073",
       "type": "sl",
