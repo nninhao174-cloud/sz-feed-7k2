@@ -1,24 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:58:44+08:00",
-  "generatedAtMs": 1797472724587,
+  "generatedAt": "2026-12-17T10:04:43+08:00",
+  "generatedAtMs": 1797473083643,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
-    "status": "idle",
-    "task": "待命",
-    "statusUpdatedAt": "2026-12-16T23:56:57+08:00"
+    "status": "working",
+    "task": "上午扫盘埋伏单",
+    "statusUpdatedAt": "2026-12-17T10:03:31+08:00"
   },
   "account": {
     "equity": 19.6698,
-    "usdtAvailable": 16.0484,
+    "usdtAvailable": 12.857,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
     "currency": "USDT"
   },
   "positions": [],
   "openOrders": [
+    {
+      "orderId": "1517277548642418688",
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "side": "buy",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 63.6,
+      "qty": 0.15,
+      "value": 9.54,
+      "tp": 68.5,
+      "sl": 60.6,
+      "createdAt": "2026-12-17T10:04:37+08:00",
+      "status": "new"
+    },
     {
       "orderId": "1517097518314405888",
       "symbol": "CFXUSDT",
@@ -36,7 +51,7 @@
     }
   ],
   "today": {
-    "placed": 0,
+    "placed": 1,
     "filled": 0,
     "cancelled": 0,
     "closed": 1,
@@ -51,7 +66,7 @@
   },
   "months": [
     {
-      "placed": 9,
+      "placed": 10,
       "filled": 4,
       "cancelled": 3,
       "closed": 4,
@@ -178,6 +193,21 @@
     }
   ],
   "orders": [
+    {
+      "orderId": "1517277548642418688",
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "posSide": "long",
+      "orderType": "limit",
+      "price": 63.6,
+      "qty": 0.15,
+      "status": "open",
+      "placedAt": "2026-12-17T10:04:37+08:00",
+      "filledAt": null,
+      "cancelledAt": null,
+      "source": "bitget",
+      "backfilled": false
+    },
     {
       "orderId": "1517097518314405888",
       "symbol": "CFXUSDT",
@@ -1350,6 +1380,11 @@
     },
     {
       "t": "2026-12-17T09:58:44+08:00",
+      "equity": 19.6698,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-17T10:04:43+08:00",
       "equity": 19.6698,
       "kind": "snapshot"
     }
