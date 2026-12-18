@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:54:41+08:00",
-  "generatedAtMs": 1797609281319,
+  "generatedAt": "2026-12-19T00:02:22+08:00",
+  "generatedAtMs": 1797609742303,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "夜盘扫描",
-    "statusUpdatedAt": "2026-12-18T23:54:01.110+08:00"
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-18T23:58:14+08:00"
   },
   "account": {
-    "equity": 9.6279,
+    "equity": 9.7705,
     "usdtAvailable": 2.857,
-    "unrealizedPnl": -0.0631,
-    "positionMargin": 6.6967,
+    "unrealizedPnl": 0.0746,
+    "positionMargin": 6.7007,
     "currency": "USDT"
   },
   "positions": [
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 64.411,
-      "value": 9.6616,
-      "margin": 3.1876,
+      "markPrice": 65.24,
+      "value": 9.786,
+      "margin": 3.1872,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.1216,
-      "pnlRate": 0.0382,
-      "liqPrice": 42.709,
+      "unrealizedPnl": 0.246,
+      "pnlRate": 0.0772,
+      "liqPrice": 42.717,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
@@ -45,14 +45,14 @@
       "side": "long",
       "qty": 336.0,
       "avgPrice": 0.0312,
-      "markPrice": 0.03065,
-      "value": 10.2984,
-      "margin": 3.509,
+      "markPrice": 0.03069,
+      "value": 10.3118,
+      "margin": 3.5135,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1848,
-      "pnlRate": -0.0528,
-      "liqPrice": 0.02097,
+      "unrealizedPnl": -0.1714,
+      "pnlRate": -0.049,
+      "liqPrice": 0.02096,
       "tp": 0.0338,
       "sl": 0.0296,
       "rr": 1.63,
@@ -64,7 +64,7 @@
   "openOrders": [],
   "today": {
     "placed": 0,
-    "filled": 2,
+    "filled": 0,
     "cancelled": 0,
     "closed": 0,
     "wins": 0,
@@ -74,7 +74,7 @@
     "netPnl": 0,
     "fees": 0,
     "winRate": null,
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "months": [
     {
@@ -367,22 +367,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 10.2028,
+      "equity": 10.2036,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 10.683,
+      "equity": 10.6838,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 10.3748,
+      "equity": 10.3756,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 10.0239,
+      "equity": 10.0247,
       "kind": "realized"
     },
     {
@@ -807,7 +807,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 9.6928,
+      "equity": 9.6936,
       "kind": "realized"
     },
     {
@@ -3648,6 +3648,11 @@
     {
       "t": "2026-12-18T23:54:41+08:00",
       "equity": 9.6279,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-19T00:02:22+08:00",
+      "equity": 9.7705,
       "kind": "snapshot"
     }
   ],
