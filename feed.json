@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:01:30+08:00",
-  "generatedAtMs": 1797552090696,
+  "generatedAt": "2026-12-18T08:02:49+08:00",
+  "generatedAtMs": 1797552169143,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,9 +11,9 @@
     "statusUpdatedAt": "2026-12-18T00:00:06+08:00"
   },
   "account": {
-    "equity": 19.5219,
+    "equity": 19.5726,
     "usdtAvailable": 12.857,
-    "unrealizedPnl": -0.1466,
+    "unrealizedPnl": -0.0971,
     "positionMargin": 3.1891,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 62.621,
-      "value": 9.3932,
+      "markPrice": 62.952,
+      "value": 9.4428,
       "margin": 3.1891,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1469,
-      "pnlRate": -0.0461,
-      "liqPrice": 42.69,
+      "unrealizedPnl": -0.0972,
+      "pnlRate": -0.0305,
+      "liqPrice": 42.692,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
@@ -362,22 +362,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 20.1809,
+      "equity": 20.1821,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 20.6611,
+      "equity": 20.6623,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 20.3529,
+      "equity": 20.3541,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 20.002,
+      "equity": 20.0032,
       "kind": "realized"
     },
     {
@@ -802,7 +802,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 19.6709,
+      "equity": 19.6721,
       "kind": "realized"
     },
     {
@@ -2688,6 +2688,11 @@
     {
       "t": "2026-12-18T08:01:30+08:00",
       "equity": 19.5219,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T08:02:49+08:00",
+      "equity": 19.5726,
       "kind": "snapshot"
     }
   ],
