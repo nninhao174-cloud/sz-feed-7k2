@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:48:12+08:00",
-  "generatedAtMs": 1797580092474,
+  "generatedAt": "2026-12-18T15:53:47+08:00",
+  "generatedAtMs": 1797580427740,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,9 +11,9 @@
     "statusUpdatedAt": "2026-12-18T12:01:47+08:00"
   },
   "account": {
-    "equity": 14.6565,
+    "equity": 14.6134,
     "usdtAvailable": 7.857,
-    "unrealizedPnl": -0.0169,
+    "unrealizedPnl": -0.0605,
     "positionMargin": 3.1886,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 63.487,
-      "value": 9.523,
+      "markPrice": 63.196,
+      "value": 9.4794,
       "margin": 3.1886,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.0169,
-      "pnlRate": -0.0053,
-      "liqPrice": 42.698,
+      "unrealizedPnl": -0.0606,
+      "pnlRate": -0.019,
+      "liqPrice": 42.696,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
@@ -362,22 +362,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 15.1862,
+      "equity": 15.1867,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 15.6664,
+      "equity": 15.6669,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 15.3582,
+      "equity": 15.3587,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 15.0073,
+      "equity": 15.0078,
       "kind": "realized"
     },
     {
@@ -802,7 +802,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 14.6762,
+      "equity": 14.6767,
       "kind": "realized"
     },
     {
@@ -3158,6 +3158,11 @@
     {
       "t": "2026-12-18T15:48:12+08:00",
       "equity": 14.6565,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T15:53:47+08:00",
+      "equity": 14.6134,
       "kind": "snapshot"
     }
   ],
