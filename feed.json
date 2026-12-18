@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:22:40+08:00",
-  "generatedAtMs": 1797567760106,
+  "generatedAt": "2026-12-18T12:25:49+08:00",
+  "generatedAtMs": 1797567949983,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,9 +11,9 @@
     "statusUpdatedAt": "2026-12-18T12:01:47+08:00"
   },
   "account": {
-    "equity": 14.5628,
+    "equity": 14.572,
     "usdtAvailable": 7.857,
-    "unrealizedPnl": -0.1105,
+    "unrealizedPnl": -0.1022,
     "positionMargin": 3.1886,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 62.862,
-      "value": 9.4293,
+      "markPrice": 62.918,
+      "value": 9.4377,
       "margin": 3.1886,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1107,
-      "pnlRate": -0.0347,
-      "liqPrice": 42.694,
+      "unrealizedPnl": -0.1023,
+      "pnlRate": -0.0321,
+      "liqPrice": 42.695,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
@@ -362,22 +362,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 15.1861,
+      "equity": 15.187,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 15.6663,
+      "equity": 15.6672,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 15.3581,
+      "equity": 15.359,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 15.0072,
+      "equity": 15.0081,
       "kind": "realized"
     },
     {
@@ -802,7 +802,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 14.6761,
+      "equity": 14.677,
       "kind": "realized"
     },
     {
@@ -2948,6 +2948,11 @@
     {
       "t": "2026-12-18T12:22:40+08:00",
       "equity": 14.5628,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T12:25:49+08:00",
+      "equity": 14.572,
       "kind": "snapshot"
     }
   ],
