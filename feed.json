@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:53:47+08:00",
-  "generatedAtMs": 1797580427740,
+  "generatedAt": "2026-12-18T16:00:28+08:00",
+  "generatedAtMs": 1797580828887,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,10 +11,10 @@
     "statusUpdatedAt": "2026-12-18T12:01:47+08:00"
   },
   "account": {
-    "equity": 14.6134,
+    "equity": 14.6334,
     "usdtAvailable": 7.857,
-    "unrealizedPnl": -0.0605,
-    "positionMargin": 3.1886,
+    "unrealizedPnl": -0.0421,
+    "positionMargin": 6.6971,
     "currency": "USDT"
   },
   "positions": [
@@ -24,42 +24,47 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 63.196,
-      "value": 9.4794,
-      "margin": 3.1886,
+      "markPrice": 63.207,
+      "value": 9.481,
+      "margin": 3.1881,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.0606,
-      "pnlRate": -0.019,
-      "liqPrice": 42.696,
+      "unrealizedPnl": -0.059,
+      "pnlRate": -0.0185,
+      "liqPrice": 42.699,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
       "tpPnl": 0.735,
       "slPnl": -0.45,
       "openedAt": "2026-12-18T07:18:51+08:00"
-    }
-  ],
-  "openOrders": [
+    },
     {
-      "orderId": "1517097518314405888",
       "symbol": "CFXUSDT",
       "coin": "CFX",
-      "side": "buy",
-      "posSide": "long",
-      "orderType": "limit",
-      "price": 0.0312,
+      "side": "long",
       "qty": 336.0,
-      "value": 10.4832,
+      "avgPrice": 0.0312,
+      "markPrice": 0.03125,
+      "value": 10.5,
+      "margin": 3.509,
+      "leverage": 3.0,
+      "marginMode": "isolated",
+      "unrealizedPnl": 0.0168,
+      "pnlRate": 0.0048,
+      "liqPrice": 0.02098,
       "tp": 0.0338,
       "sl": 0.0296,
-      "createdAt": "2026-12-16T22:09:15+08:00",
-      "status": "new"
+      "rr": 1.63,
+      "tpPnl": 0.8736,
+      "slPnl": -0.5376,
+      "openedAt": "2026-12-18T15:57:12+08:00"
     }
   ],
+  "openOrders": [],
   "today": {
     "placed": 0,
-    "filled": 1,
+    "filled": 2,
     "cancelled": 0,
     "closed": 0,
     "wins": 0,
@@ -74,7 +79,7 @@
   "months": [
     {
       "placed": 10,
-      "filled": 5,
+      "filled": 6,
       "cancelled": 3,
       "closed": 4,
       "wins": 1,
@@ -223,9 +228,9 @@
       "orderType": "limit",
       "price": 0.0312,
       "qty": 336.0,
-      "status": "open",
+      "status": "filled",
       "placedAt": "2026-12-16T22:09:15+08:00",
-      "filledAt": null,
+      "filledAt": "2026-12-18T15:57:12+08:00",
       "cancelledAt": null,
       "source": "bitget",
       "backfilled": false
@@ -362,22 +367,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 15.1867,
+      "equity": 15.1868,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 15.6669,
+      "equity": 15.667,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 15.3587,
+      "equity": 15.3588,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 15.0078,
+      "equity": 15.0079,
       "kind": "realized"
     },
     {
@@ -802,7 +807,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 14.6767,
+      "equity": 14.6768,
       "kind": "realized"
     },
     {
@@ -3164,9 +3169,21 @@
       "t": "2026-12-18T15:53:47+08:00",
       "equity": 14.6134,
       "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T16:00:28+08:00",
+      "equity": 14.6334,
+      "kind": "snapshot"
     }
   ],
   "events": [
+    {
+      "id": "fill-1517728663497084929",
+      "type": "fill",
+      "t": "2026-12-18T15:57:12+08:00",
+      "symbol": "CFXUSDT",
+      "text": "CFX 开仓成交 336 @ 0.0312"
+    },
     {
       "id": "fill-1517598218709110829",
       "type": "fill",
