@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T22:40:23+08:00",
-  "generatedAtMs": 1797604823728,
+  "generatedAt": "2026-12-18T22:43:18+08:00",
+  "generatedAtMs": 1797604998110,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "夜盘扫描",
-    "statusUpdatedAt": "2026-12-18T22:39:25+08:00"
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-18T22:41:04+08:00"
   },
   "account": {
-    "equity": 9.3855,
+    "equity": 9.4073,
     "usdtAvailable": 2.857,
-    "unrealizedPnl": -0.3017,
+    "unrealizedPnl": -0.2799,
     "positionMargin": 6.6967,
     "currency": "USDT"
   },
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 63.58,
-      "value": 9.537,
+      "markPrice": 63.726,
+      "value": 9.5589,
       "margin": 3.1876,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.003,
-      "pnlRate": -0.0009,
+      "unrealizedPnl": 0.0189,
+      "pnlRate": 0.0059,
       "liqPrice": 42.705,
       "tp": 68.5,
       "sl": 60.6,
@@ -3573,6 +3573,11 @@
     {
       "t": "2026-12-18T22:40:23+08:00",
       "equity": 9.3855,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-18T22:43:18+08:00",
+      "equity": 9.4073,
       "kind": "snapshot"
     }
   ],
