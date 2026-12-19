@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:23:02+08:00",
-  "generatedAtMs": 1797704582939,
+  "generatedAt": "2026-12-20T02:31:06+08:00",
+  "generatedAtMs": 1797705066121,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,9 +11,9 @@
     "statusUpdatedAt": "2026-12-20T00:00:51.322+08:00"
   },
   "account": {
-    "equity": 3.6521,
+    "equity": 3.6605,
     "usdtAvailable": 0.0,
-    "unrealizedPnl": 0.3176,
+    "unrealizedPnl": 0.326,
     "positionMargin": 3.1842,
     "currency": "USDT"
   },
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 65.719,
-      "value": 9.8578,
+      "markPrice": 65.775,
+      "value": 9.8663,
       "margin": 3.1842,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.3179,
-      "pnlRate": 0.0998,
+      "unrealizedPnl": 0.3262,
+      "pnlRate": 0.1024,
       "liqPrice": 42.74,
       "tp": 68.5,
       "sl": 60.6,
@@ -5225,6 +5225,11 @@
     {
       "t": "2026-12-20T02:23:02+08:00",
       "equity": 3.6521,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-20T02:31:06+08:00",
+      "equity": 3.6605,
       "kind": "snapshot"
     }
   ],
