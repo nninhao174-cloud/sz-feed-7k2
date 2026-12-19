@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:24:10+08:00",
-  "generatedAtMs": 1797639850196,
+  "generatedAt": "2026-12-19T08:29:49+08:00",
+  "generatedAtMs": 1797640189901,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,9 +11,9 @@
     "statusUpdatedAt": "2026-12-18T23:58:14+08:00"
   },
   "account": {
-    "equity": 10.0324,
+    "equity": 10.013,
     "usdtAvailable": 2.857,
-    "unrealizedPnl": 0.3302,
+    "unrealizedPnl": 0.3107,
     "positionMargin": 6.7026,
     "currency": "USDT"
   },
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 66.475,
-      "value": 9.9712,
+      "markPrice": 66.564,
+      "value": 9.9846,
       "margin": 3.1862,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.4313,
-      "pnlRate": 0.1354,
+      "unrealizedPnl": 0.4446,
+      "pnlRate": 0.1396,
       "liqPrice": 42.731,
       "tp": 68.5,
       "sl": 60.6,
@@ -45,13 +45,13 @@
       "side": "long",
       "qty": 336.0,
       "avgPrice": 0.0312,
-      "markPrice": 0.0309,
-      "value": 10.3824,
+      "markPrice": 0.0308,
+      "value": 10.3488,
       "margin": 3.5164,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.1008,
-      "pnlRate": -0.0288,
+      "unrealizedPnl": -0.1344,
+      "pnlRate": -0.0384,
       "liqPrice": 0.02095,
       "tp": 0.0338,
       "sl": 0.0296,
@@ -367,22 +367,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 10.208,
+      "equity": 10.2081,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 10.6882,
+      "equity": 10.6883,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 10.38,
+      "equity": 10.3801,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 10.0291,
+      "equity": 10.0292,
       "kind": "realized"
     },
     {
@@ -807,7 +807,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 9.698,
+      "equity": 9.6981,
       "kind": "realized"
     },
     {
@@ -4143,6 +4143,11 @@
     {
       "t": "2026-12-19T08:24:10+08:00",
       "equity": 10.0324,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-19T08:29:49+08:00",
+      "equity": 10.013,
       "kind": "snapshot"
     }
   ],
