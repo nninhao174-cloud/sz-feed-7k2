@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T10:36:12+08:00",
-  "generatedAtMs": 1797647772818,
+  "generatedAt": "2026-12-19T10:42:12+08:00",
+  "generatedAtMs": 1797648132237,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "待命",
-    "statusUpdatedAt": "2026-12-19T10:36:03.511+08:00"
+    "task": "上午扫盘埋伏单",
+    "statusUpdatedAt": "2026-12-19T10:40:09.204+08:00"
   },
   "account": {
-    "equity": 10.0899,
+    "equity": 10.0448,
     "usdtAvailable": 2.857,
-    "unrealizedPnl": 0.3832,
+    "unrealizedPnl": 0.3381,
     "positionMargin": 6.7026,
     "currency": "USDT"
   },
@@ -24,14 +24,14 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 66.336,
-      "value": 9.9504,
+      "markPrice": 66.237,
+      "value": 9.9355,
       "margin": 3.1862,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.4104,
-      "pnlRate": 0.1288,
-      "liqPrice": 42.73,
+      "unrealizedPnl": 0.3956,
+      "pnlRate": 0.1242,
+      "liqPrice": 42.729,
       "tp": 68.5,
       "sl": 60.6,
       "rr": 1.63,
@@ -45,13 +45,13 @@
       "side": "long",
       "qty": 336.0,
       "avgPrice": 0.0312,
-      "markPrice": 0.03112,
-      "value": 10.4563,
+      "markPrice": 0.03103,
+      "value": 10.4261,
       "margin": 3.5164,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": -0.0269,
-      "pnlRate": -0.0077,
+      "unrealizedPnl": -0.0571,
+      "pnlRate": -0.0163,
       "liqPrice": 0.02095,
       "tp": 0.0338,
       "sl": 0.0296,
@@ -4268,6 +4268,11 @@
     {
       "t": "2026-12-19T10:36:12+08:00",
       "equity": 10.0899,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-19T10:42:12+08:00",
+      "equity": 10.0448,
       "kind": "snapshot"
     }
   ],
