@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:25:36+08:00",
-  "generatedAtMs": 1797697536987,
+  "generatedAt": "2026-12-20T00:28:16+08:00",
+  "generatedAtMs": 1797697696438,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,7 +11,7 @@
     "statusUpdatedAt": "2026-12-20T00:00:51.322+08:00"
   },
   "account": {
-    "equity": 3.6621,
+    "equity": 3.662,
     "usdtAvailable": 0.0,
     "unrealizedPnl": 0.3253,
     "positionMargin": 3.1842,
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 65.77,
-      "value": 9.8655,
+      "markPrice": 65.768,
+      "value": 9.8652,
       "margin": 3.1842,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.3255,
-      "pnlRate": 0.1022,
+      "unrealizedPnl": 0.3252,
+      "pnlRate": 0.1021,
       "liqPrice": 42.74,
       "tp": 68.5,
       "sl": 60.6,
@@ -374,22 +374,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 3.8677,
+      "equity": 3.8676,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 4.3479,
+      "equity": 4.3478,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 4.0397,
+      "equity": 4.0396,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 3.6888,
+      "equity": 3.6887,
       "kind": "realized"
     },
     {
@@ -814,7 +814,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 3.3577,
+      "equity": 3.3576,
       "kind": "realized"
     },
     {
@@ -4444,7 +4444,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": 3.3441,
+      "equity": 3.344,
       "kind": "realized"
     },
     {
@@ -5105,6 +5105,11 @@
     {
       "t": "2026-12-20T00:25:36+08:00",
       "equity": 3.6621,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-20T00:28:16+08:00",
+      "equity": 3.662,
       "kind": "snapshot"
     }
   ],
