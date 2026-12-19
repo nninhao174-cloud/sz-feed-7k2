@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T13:26:15+08:00",
-  "generatedAtMs": 1797657975530,
+  "generatedAt": "2026-12-19T13:27:52+08:00",
+  "generatedAtMs": 1797658072874,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,10 +11,10 @@
     "statusUpdatedAt": "2026-12-19T11:58:24+08:00"
   },
   "account": {
-    "equity": 10.0558,
-    "usdtAvailable": 2.857,
-    "unrealizedPnl": 0.3506,
-    "positionMargin": 6.7021,
+    "equity": 3.6867,
+    "usdtAvailable": 0.0,
+    "unrealizedPnl": 0.3497,
+    "positionMargin": 3.1857,
     "currency": "USDT"
   },
   "positions": [
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 65.984,
-      "value": 9.8976,
+      "markPrice": 65.934,
+      "value": 9.8901,
       "margin": 3.1857,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.3576,
-      "pnlRate": 0.1123,
+      "unrealizedPnl": 0.3501,
+      "pnlRate": 0.1099,
       "liqPrice": 42.731,
       "tp": 68.5,
       "sl": 60.6,
@@ -38,27 +38,6 @@
       "tpPnl": 0.735,
       "slPnl": -0.45,
       "openedAt": "2026-12-18T07:18:51+08:00"
-    },
-    {
-      "symbol": "CFXUSDT",
-      "coin": "CFX",
-      "side": "long",
-      "qty": 336.0,
-      "avgPrice": 0.0312,
-      "markPrice": 0.03118,
-      "value": 10.4765,
-      "margin": 3.5164,
-      "leverage": 3.0,
-      "marginMode": "isolated",
-      "unrealizedPnl": -0.0067,
-      "pnlRate": -0.0019,
-      "liqPrice": 0.02095,
-      "tp": 0.0338,
-      "sl": 0.0296,
-      "rr": 1.63,
-      "tpPnl": 0.8736,
-      "slPnl": -0.5376,
-      "openedAt": "2026-12-18T15:57:12+08:00"
     }
   ],
   "openOrders": [],
@@ -66,14 +45,14 @@
     "placed": 0,
     "filled": 0,
     "cancelled": 0,
-    "closed": 0,
+    "closed": 1,
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "grossProfit": 0,
-    "grossLoss": 0,
-    "netPnl": 0,
-    "fees": 0,
-    "winRate": null,
+    "grossLoss": -0.0136,
+    "netPnl": -0.0136,
+    "fees": -0.0084,
+    "winRate": 0.0,
     "date": "2026-12-19"
   },
   "months": [
@@ -81,14 +60,14 @@
       "placed": 10,
       "filled": 6,
       "cancelled": 3,
-      "closed": 4,
+      "closed": 5,
       "wins": 1,
-      "losses": 3,
+      "losses": 4,
       "grossProfit": 0.4802,
-      "grossLoss": -0.9902,
-      "netPnl": -0.51,
-      "fees": -0.0319,
-      "winRate": 0.25,
+      "grossLoss": -1.0038,
+      "netPnl": -0.5236,
+      "fees": -0.0403,
+      "winRate": 0.2,
       "daily": [
         {
           "date": "2026-12-15",
@@ -104,6 +83,11 @@
           "date": "2026-12-17",
           "netPnl": -0.3311,
           "trades": 1
+        },
+        {
+          "date": "2026-12-19",
+          "netPnl": -0.0136,
+          "trades": 1
         }
       ],
       "month": "2026-12",
@@ -111,6 +95,29 @@
     }
   ],
   "trades": [
+    {
+      "positionId": "1517728663498506241",
+      "symbol": "CFXUSDT",
+      "coin": "CFX",
+      "side": "long",
+      "entry": 0.0312,
+      "exit": 0.03115,
+      "qty": 336.0,
+      "value": 10.4832,
+      "realizedPnl": -0.0168,
+      "fees": -0.0084,
+      "funding": 0.0116,
+      "netPnl": -0.0136,
+      "tp": 0.0338,
+      "sl": 0.0296,
+      "rr": 1.63,
+      "exitType": "手动平仓",
+      "marginMode": "isolated",
+      "openedAt": "2026-12-18T15:57:12+08:00",
+      "closedAt": "2026-12-19T13:27:29+08:00",
+      "openOrderId": "1517097518314405888",
+      "closeOrderId": "1518053375583830016"
+    },
     {
       "positionId": "1516990382037123073",
       "symbol": "HYPEUSDT",
@@ -367,22 +374,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 10.2115,
+      "equity": 3.8664,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 10.6917,
+      "equity": 4.3466,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 10.3835,
+      "equity": 4.0384,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 10.0326,
+      "equity": 3.6875,
       "kind": "realized"
     },
     {
@@ -807,7 +814,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 9.7015,
+      "equity": 3.3564,
       "kind": "realized"
     },
     {
@@ -4434,9 +4441,26 @@
       "t": "2026-12-19T13:26:15+08:00",
       "equity": 10.0558,
       "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-19T13:27:29+08:00",
+      "equity": 3.3428,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-19T13:27:52+08:00",
+      "equity": 3.6867,
+      "kind": "snapshot"
     }
   ],
   "events": [
+    {
+      "id": "close-1517728663498506241",
+      "type": "close",
+      "t": "2026-12-19T13:27:29+08:00",
+      "symbol": "CFXUSDT",
+      "text": "CFX 手动平仓，净盈亏 -0.0136 U"
+    },
     {
       "id": "fill-1517728663497084929",
       "type": "fill",
