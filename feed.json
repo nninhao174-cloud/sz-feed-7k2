@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:59:51+08:00",
-  "generatedAtMs": 1797688791138,
+  "generatedAt": "2026-12-19T22:03:00+08:00",
+  "generatedAtMs": 1797688980024,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "待命",
-    "statusUpdatedAt": "2026-12-19T21:58:18.517+08:00"
+    "task": "夜盘扫描",
+    "statusUpdatedAt": "2026-12-19T22:02:11.698+08:00"
   },
   "account": {
-    "equity": 3.6971,
+    "equity": 3.7016,
     "usdtAvailable": 0.0,
-    "unrealizedPnl": 0.3596,
+    "unrealizedPnl": 0.3638,
     "positionMargin": 3.1847,
     "currency": "USDT"
   },
@@ -24,13 +24,13 @@
       "side": "long",
       "qty": 0.15,
       "avgPrice": 63.6,
-      "markPrice": 65.999,
-      "value": 9.8998,
+      "markPrice": 66.027,
+      "value": 9.904,
       "margin": 3.1847,
       "leverage": 3.0,
       "marginMode": "isolated",
-      "unrealizedPnl": 0.3599,
-      "pnlRate": 0.113,
+      "unrealizedPnl": 0.364,
+      "pnlRate": 0.1143,
       "liqPrice": 42.738,
       "tp": 68.5,
       "sl": 60.6,
@@ -374,22 +374,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 3.8679,
+      "equity": 3.8682,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 4.3481,
+      "equity": 4.3484,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 4.0399,
+      "equity": 4.0402,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 3.689,
+      "equity": 3.6893,
       "kind": "realized"
     },
     {
@@ -814,7 +814,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 3.3579,
+      "equity": 3.3582,
       "kind": "realized"
     },
     {
@@ -4444,7 +4444,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": 3.3443,
+      "equity": 3.3446,
       "kind": "realized"
     },
     {
@@ -4960,6 +4960,11 @@
     {
       "t": "2026-12-19T21:59:51+08:00",
       "equity": 3.6971,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-19T22:03:00+08:00",
+      "equity": 3.7016,
       "kind": "snapshot"
     }
   ],
