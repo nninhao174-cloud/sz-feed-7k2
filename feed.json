@@ -1,58 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:59:18+08:00",
-  "generatedAtMs": 1797735558487,
+  "generatedAt": "2026-12-20T11:04:18+08:00",
+  "generatedAtMs": 1797735858868,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "待命",
-    "statusUpdatedAt": "2026-12-20T10:58:11+08:00"
+    "task": "上午扫盘埋伏单",
+    "statusUpdatedAt": "2026-12-20T11:03:57.493+08:00"
   },
   "account": {
-    "equity": 3.7108,
-    "usdtAvailable": 0.0,
-    "unrealizedPnl": 0.3762,
-    "positionMargin": 3.1832,
+    "equity": 0.1526,
+    "usdtAvailable": null,
+    "unrealizedPnl": 0.0,
+    "positionMargin": 0,
     "currency": "USDT"
   },
-  "positions": [
-    {
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "side": "long",
-      "qty": 0.15,
-      "avgPrice": 63.6,
-      "markPrice": 66.11,
-      "value": 9.9165,
-      "margin": 3.1832,
-      "leverage": 3.0,
-      "marginMode": "isolated",
-      "unrealizedPnl": 0.3765,
-      "pnlRate": 0.1182,
-      "liqPrice": 42.748,
-      "tp": 68.5,
-      "sl": 60.6,
-      "rr": 1.63,
-      "tpPnl": 0.735,
-      "slPnl": -0.45,
-      "openedAt": "2026-12-18T07:18:51+08:00"
-    }
-  ],
+  "positions": [],
   "openOrders": [],
   "today": {
     "placed": 0,
     "filled": 0,
     "cancelled": 0,
-    "closed": 0,
-    "wins": 0,
+    "closed": 1,
+    "wins": 1,
     "losses": 0,
-    "grossProfit": 0,
+    "grossProfit": 0.3317,
     "grossLoss": 0,
-    "netPnl": 0,
-    "fees": 0,
-    "winRate": null,
+    "netPnl": 0.3317,
+    "fees": -0.0078,
+    "winRate": 1.0,
     "date": "2026-12-20"
   },
   "months": [
@@ -60,14 +38,14 @@
       "placed": 10,
       "filled": 6,
       "cancelled": 3,
-      "closed": 5,
-      "wins": 1,
+      "closed": 6,
+      "wins": 2,
       "losses": 4,
-      "grossProfit": 0.4802,
+      "grossProfit": 0.8119,
       "grossLoss": -1.0038,
-      "netPnl": -0.5236,
-      "fees": -0.0403,
-      "winRate": 0.2,
+      "netPnl": -0.1919,
+      "fees": -0.0481,
+      "winRate": 0.3333,
       "daily": [
         {
           "date": "2026-12-15",
@@ -88,6 +66,11 @@
           "date": "2026-12-19",
           "netPnl": -0.0136,
           "trades": 1
+        },
+        {
+          "date": "2026-12-20",
+          "netPnl": 0.3317,
+          "trades": 1
         }
       ],
       "month": "2026-12",
@@ -95,6 +78,29 @@
     }
   ],
   "trades": [
+    {
+      "positionId": "1517598218710532096",
+      "symbol": "HYPEUSDT",
+      "coin": "HYPE",
+      "side": "long",
+      "entry": 63.6,
+      "exit": 65.906,
+      "qty": 0.15,
+      "value": 9.54,
+      "realizedPnl": 0.3459,
+      "fees": -0.0078,
+      "funding": -0.0063,
+      "netPnl": 0.3317,
+      "tp": 68.5,
+      "sl": 60.6,
+      "rr": 1.63,
+      "exitType": "手动平仓",
+      "marginMode": "isolated",
+      "openedAt": "2026-12-18T07:18:51+08:00",
+      "closedAt": "2026-12-20T11:00:42+08:00",
+      "openOrderId": "1517277548642418688",
+      "closeOrderId": "1518378822628655104"
+    },
     {
       "positionId": "1517728663498506241",
       "symbol": "CFXUSDT",
@@ -374,22 +380,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 3.8664,
+      "equity": 0.3445,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 4.3466,
+      "equity": 0.8247,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 4.0384,
+      "equity": 0.5165,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 3.6875,
+      "equity": 0.1656,
       "kind": "realized"
     },
     {
@@ -814,7 +820,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": 3.3564,
+      "equity": -0.1655,
       "kind": "realized"
     },
     {
@@ -4444,7 +4450,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": 3.3428,
+      "equity": -0.1791,
       "kind": "realized"
     },
     {
@@ -5741,9 +5747,26 @@
       "t": "2026-12-20T10:59:18+08:00",
       "equity": 3.7108,
       "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-20T11:00:42+08:00",
+      "equity": 0.1526,
+      "kind": "realized"
+    },
+    {
+      "t": "2026-12-20T11:04:18+08:00",
+      "equity": 0.1526,
+      "kind": "snapshot"
     }
   ],
   "events": [
+    {
+      "id": "close-1517598218710532096",
+      "type": "close",
+      "t": "2026-12-20T11:00:42+08:00",
+      "symbol": "HYPEUSDT",
+      "text": "HYPE 手动平仓，净盈亏 +0.3317 U"
+    },
     {
       "id": "close-1517728663498506241",
       "type": "close",
