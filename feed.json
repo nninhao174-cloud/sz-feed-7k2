@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:57:19+08:00",
-  "generatedAtMs": 1797883039457,
+  "generatedAt": "2026-12-22T04:02:35+08:00",
+  "generatedAtMs": 1797883355072,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,7 +11,7 @@
     "statusUpdatedAt": "2026-12-21T23:57:48.740+08:00"
   },
   "account": {
-    "equity": 0.1465,
+    "equity": 0.1463,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -35,7 +35,7 @@
   },
   "months": [
     {
-      "placed": 11,
+      "placed": 10,
       "filled": 6,
       "cancelled": 3,
       "closed": 6,
@@ -74,7 +74,7 @@
         }
       ],
       "month": "2026-12",
-      "uncountedCancels": 2
+      "uncountedCancels": 1
     }
   ],
   "trades": [
@@ -218,21 +218,6 @@
     }
   ],
   "orders": [
-    {
-      "orderId": "1518908496798662656",
-      "symbol": "HYPEUSDT",
-      "coin": "HYPE",
-      "posSide": "long",
-      "orderType": "limit",
-      "price": 64.65,
-      "qty": 0.2,
-      "status": "cancelled",
-      "placedAt": "2026-12-21T22:05:26+08:00",
-      "filledAt": null,
-      "cancelledAt": null,
-      "source": "bitget",
-      "backfilled": false
-    },
     {
       "orderId": "1517277548642418688",
       "symbol": "HYPEUSDT",
@@ -395,22 +380,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3384,
+      "equity": 0.3382,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8186,
+      "equity": 0.8184,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5104,
+      "equity": 0.5102,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1595,
+      "equity": 0.1593,
       "kind": "realized"
     },
     {
@@ -835,7 +820,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1716,
+      "equity": -0.1718,
       "kind": "realized"
     },
     {
@@ -4465,7 +4450,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1852,
+      "equity": -0.1854,
       "kind": "realized"
     },
     {
@@ -5765,7 +5750,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1465,
+      "equity": 0.1463,
       "kind": "realized"
     },
     {
@@ -8156,6 +8141,11 @@
     {
       "t": "2026-12-22T03:57:19+08:00",
       "equity": 0.1465,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-22T04:02:35+08:00",
+      "equity": 0.1463,
       "kind": "snapshot"
     }
   ],
