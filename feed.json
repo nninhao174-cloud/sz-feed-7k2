@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:56:22+08:00",
-  "generatedAtMs": 1798041382554,
+  "generatedAt": "2026-12-24T00:03:04+08:00",
+  "generatedAtMs": 1798041784337,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
     "task": "待命",
-    "statusUpdatedAt": "2026-12-23T23:53:01+08:00"
+    "statusUpdatedAt": "2026-12-23T23:58:35+08:00"
   },
   "account": {
-    "equity": 0.1484,
+    "equity": 0.1488,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -31,7 +31,7 @@
     "netPnl": 0,
     "fees": 0,
     "winRate": null,
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   "months": [
     {
@@ -380,22 +380,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3403,
+      "equity": 0.3407,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8205,
+      "equity": 0.8209,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5123,
+      "equity": 0.5127,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1614,
+      "equity": 0.1618,
       "kind": "realized"
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1697,
+      "equity": -0.1693,
       "kind": "realized"
     },
     {
@@ -4450,7 +4450,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1833,
+      "equity": -0.1829,
       "kind": "realized"
     },
     {
@@ -5750,7 +5750,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1484,
+      "equity": 0.1488,
       "kind": "realized"
     },
     {
@@ -10741,6 +10741,11 @@
     {
       "t": "2026-12-23T23:56:22+08:00",
       "equity": 0.1484,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-24T00:03:04+08:00",
+      "equity": 0.1488,
       "kind": "snapshot"
     }
   ],
