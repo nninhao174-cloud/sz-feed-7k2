@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T15:53:29+08:00",
-  "generatedAtMs": 1798098809536,
+  "generatedAt": "2026-12-24T16:01:37+08:00",
+  "generatedAtMs": 1798099297760,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -11,7 +11,7 @@
     "statusUpdatedAt": "2026-12-24T11:58:59+08:00"
   },
   "account": {
-    "equity": 0.1536,
+    "equity": 0.154,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -380,22 +380,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3455,
+      "equity": 0.3459,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8257,
+      "equity": 0.8261,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5175,
+      "equity": 0.5179,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1666,
+      "equity": 0.167,
       "kind": "realized"
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1645,
+      "equity": -0.1641,
       "kind": "realized"
     },
     {
@@ -4450,7 +4450,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1781,
+      "equity": -0.1777,
       "kind": "realized"
     },
     {
@@ -5750,7 +5750,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1536,
+      "equity": 0.154,
       "kind": "realized"
     },
     {
@@ -11676,6 +11676,11 @@
     {
       "t": "2026-12-24T15:53:29+08:00",
       "equity": 0.1536,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-24T16:01:37+08:00",
+      "equity": 0.154,
       "kind": "snapshot"
     }
   ],
