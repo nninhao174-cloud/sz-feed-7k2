@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T23:53:45+08:00",
-  "generatedAtMs": 1798214025079,
+  "generatedAt": "2026-12-26T00:03:27+08:00",
+  "generatedAtMs": 1798214607737,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "夜盘扫描",
-    "statusUpdatedAt": "2026-12-25T23:53:22+08:00"
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-25T23:56:49+08:00"
   },
   "account": {
-    "equity": 0.1556,
+    "equity": 0.1557,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -31,7 +31,7 @@
     "netPnl": 0,
     "fees": 0,
     "winRate": null,
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   "months": [
     {
@@ -380,22 +380,22 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3475,
+      "equity": 0.3476,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8277,
+      "equity": 0.8278,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5195,
+      "equity": 0.5196,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1686,
+      "equity": 0.1687,
       "kind": "realized"
     },
     {
@@ -820,7 +820,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1625,
+      "equity": -0.1624,
       "kind": "realized"
     },
     {
@@ -4450,7 +4450,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1761,
+      "equity": -0.176,
       "kind": "realized"
     },
     {
@@ -5750,7 +5750,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1556,
+      "equity": 0.1557,
       "kind": "realized"
     },
     {
@@ -13566,6 +13566,11 @@
     {
       "t": "2026-12-25T23:53:45+08:00",
       "equity": 0.1556,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-26T00:03:27+08:00",
+      "equity": 0.1557,
       "kind": "snapshot"
     }
   ],
