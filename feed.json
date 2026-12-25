@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:55:11+08:00",
-  "generatedAtMs": 1798224911460,
+  "generatedAt": "2026-12-26T02:58:36+08:00",
+  "generatedAtMs": 1798225116258,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
@@ -13745,6 +13745,11 @@
     },
     {
       "t": "2026-12-26T02:55:11+08:00",
+      "equity": 0.1561,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-26T02:58:36+08:00",
       "equity": 0.1561,
       "kind": "snapshot"
     }
