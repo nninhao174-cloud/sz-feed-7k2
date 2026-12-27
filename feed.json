@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T10:17:18+08:00",
-  "generatedAtMs": 1798337838199,
+  "generatedAt": "2026-12-27T10:20:31+08:00",
+  "generatedAtMs": 1798338031713,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
     "task": "待命",
-    "statusUpdatedAt": "2026-12-27T10:13:02+08:00"
+    "statusUpdatedAt": "2026-12-27T10:19:05+08:00"
   },
   "account": {
-    "equity": 0.1563,
+    "equity": 0.1561,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -380,28 +380,23 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3482,
+      "equity": 0.348,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8284,
+      "equity": 0.8282,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5202,
+      "equity": 0.52,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1693,
+      "equity": 0.1691,
       "kind": "realized"
-    },
-    {
-      "t": "2026-12-16T20:49:35+08:00",
-      "equity": 8.1295,
-      "kind": "snapshot"
     },
     {
       "t": "2026-12-16T20:54:18+08:00",
@@ -610,7 +605,7 @@
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1618,
+      "equity": -0.162,
       "kind": "realized"
     },
     {
@@ -4240,7 +4235,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1754,
+      "equity": -0.1756,
       "kind": "realized"
     },
     {
@@ -5540,7 +5535,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1563,
+      "equity": 0.1561,
       "kind": "realized"
     },
     {
@@ -15411,6 +15406,11 @@
     {
       "t": "2026-12-27T10:17:18+08:00",
       "equity": 0.1563,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-27T10:20:31+08:00",
+      "equity": 0.1561,
       "kind": "snapshot"
     }
   ],
