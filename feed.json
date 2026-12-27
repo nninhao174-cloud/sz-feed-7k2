@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:13:09+08:00",
-  "generatedAtMs": 1798380789276,
+  "generatedAt": "2026-12-27T22:20:33+08:00",
+  "generatedAtMs": 1798381233098,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "夜盘扫描",
-    "statusUpdatedAt": "2026-12-27T22:13:06+08:00"
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-27T22:20:28+08:00"
   },
   "account": {
-    "equity": 0.1578,
+    "equity": 0.1576,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -380,33 +380,28 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3497,
+      "equity": 0.3495,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8299,
+      "equity": 0.8297,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5217,
+      "equity": 0.5215,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1708,
+      "equity": 0.1706,
       "kind": "realized"
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1603,
+      "equity": -0.1605,
       "kind": "realized"
-    },
-    {
-      "t": "2026-12-17T08:38:41+08:00",
-      "equity": 19.669,
-      "kind": "snapshot"
     },
     {
       "t": "2026-12-17T08:46:19+08:00",
@@ -3530,7 +3525,7 @@
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1739,
+      "equity": -0.1741,
       "kind": "realized"
     },
     {
@@ -4830,7 +4825,7 @@
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1578,
+      "equity": 0.1576,
       "kind": "realized"
     },
     {
@@ -15411,6 +15406,11 @@
     {
       "t": "2026-12-27T22:13:09+08:00",
       "equity": 0.1578,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-27T22:20:33+08:00",
+      "equity": 0.1576,
       "kind": "snapshot"
     }
   ],
