@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:27:29+08:00",
-  "generatedAtMs": 1798601249820,
+  "generatedAt": "2026-12-30T11:30:06+08:00",
+  "generatedAtMs": 1798601406270,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
-    "task": "上午扫盘埋伏单",
-    "statusUpdatedAt": "2026-12-30T11:27:17+08:00"
+    "task": "待命",
+    "statusUpdatedAt": "2026-12-30T11:27:43+08:00"
   },
   "account": {
     "equity": 0.1532,
@@ -407,11 +407,6 @@
       "t": "2026-12-19T13:27:29+08:00",
       "equity": -0.1785,
       "kind": "realized"
-    },
-    {
-      "t": "2026-12-19T20:40:41+08:00",
-      "equity": 3.5949,
-      "kind": "snapshot"
     },
     {
       "t": "2026-12-19T20:44:18+08:00",
@@ -15410,6 +15405,11 @@
     },
     {
       "t": "2026-12-30T11:27:29+08:00",
+      "equity": 0.1532,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2026-12-30T11:30:06+08:00",
       "equity": 0.1532,
       "kind": "snapshot"
     }
