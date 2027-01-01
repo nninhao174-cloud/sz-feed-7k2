@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T22:12:03+08:00",
-  "generatedAtMs": 1798812723845,
+  "generatedAt": "2027-01-01T22:18:41+08:00",
+  "generatedAtMs": 1798813121187,
   "timezone": "UTC+8",
   "source": "Bitget 统一账户 v3（只读）",
   "bot": {
     "name": "山寨猎手",
     "status": "idle",
     "task": "待命",
-    "statusUpdatedAt": "2027-01-01T22:10:17+08:00"
+    "statusUpdatedAt": "2027-01-01T22:12:22+08:00"
   },
   "account": {
-    "equity": 0.1602,
+    "equity": 0.16,
     "usdtAvailable": null,
     "unrealizedPnl": 0.0,
     "positionMargin": 0,
@@ -396,43 +396,38 @@
   "equityCurve": [
     {
       "t": "2026-12-15T01:44:42+08:00",
-      "equity": 0.3521,
+      "equity": 0.3519,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T02:15:00+08:00",
-      "equity": 0.8323,
+      "equity": 0.8321,
       "kind": "realized"
     },
     {
       "t": "2026-12-15T14:19:39+08:00",
-      "equity": 0.5241,
+      "equity": 0.5239,
       "kind": "realized"
     },
     {
       "t": "2026-12-16T15:41:55+08:00",
-      "equity": 0.1732,
+      "equity": 0.173,
       "kind": "realized"
     },
     {
       "t": "2026-12-17T00:14:23+08:00",
-      "equity": -0.1579,
+      "equity": -0.1581,
       "kind": "realized"
     },
     {
       "t": "2026-12-19T13:27:29+08:00",
-      "equity": -0.1715,
+      "equity": -0.1717,
       "kind": "realized"
     },
     {
       "t": "2026-12-20T11:00:42+08:00",
-      "equity": 0.1602,
+      "equity": 0.16,
       "kind": "realized"
-    },
-    {
-      "t": "2026-12-22T06:42:40+08:00",
-      "equity": 0.1474,
-      "kind": "snapshot"
     },
     {
       "t": "2026-12-22T06:46:15+08:00",
@@ -15427,6 +15422,11 @@
     {
       "t": "2027-01-01T22:12:03+08:00",
       "equity": 0.1602,
+      "kind": "snapshot"
+    },
+    {
+      "t": "2027-01-01T22:18:41+08:00",
+      "equity": 0.16,
       "kind": "snapshot"
     }
   ],
